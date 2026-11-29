@@ -712,5 +712,11 @@
     "name": "Release v2.5.2",
     "publishedAt": "2026-11-24T19:28:00Z",
     "prerelease": false
+  },
+  {
+    "tag": "v2.5.3",
+    "name": "Release v2.5.3",
+    "publishedAt": "2026-11-28T18:00:02Z",
+    "prerelease": false
   }
 ]
